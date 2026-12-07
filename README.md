@@ -21,13 +21,14 @@ Then open <http://localhost:8000>.
 ├── styles.css      # layout, theme and responsive styles
 ├── script.js       # nav, scroll reveal, copy email
 ├── assets/
-│   ├── avatar.jpg  # nav logo, favicon and social image
+│   ├── avatar.jpg  # nav logo and social image
+│   ├── favicon.png # browser and home-screen icon
 │   └── certificates/
 │       └── pip-collector.png
 └── .nojekyll       # serve files directly, no Jekyll processing
 ```
 
-The logo, favicon and social image all use `assets/avatar.jpg`. Replace that file with a newer GitHub avatar if the profile picture changes.
+The logo and social image use `assets/avatar.jpg`; the favicon uses a 180×180 `assets/favicon.png`. Replace both when the profile picture changes.
 
 ## Adding certificates
 

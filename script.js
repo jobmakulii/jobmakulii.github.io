@@ -75,6 +75,24 @@ if (navToggle && nav) {
   });
 }
 
+/* Back to top: works even when the URL already ends in #top */
+
+const topLink = document.querySelector('a[href="#top"]');
+
+if (topLink) {
+  topLink.addEventListener("click", (event) => {
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    if (window.history.replaceState) {
+      window.history.replaceState(
+        null,
+        "",
+        window.location.pathname + window.location.search
+      );
+    }
+  });
+}
+
 /* Reveal on scroll */
 
 if (!reduceMotion && "IntersectionObserver" in window) {
