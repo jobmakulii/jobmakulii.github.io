@@ -85,6 +85,20 @@ h3 {
   margin-inline: auto;
 }
 
+.top-anchor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+main[id],
+section[id] {
+  scroll-margin-top: 88px;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -149,16 +163,13 @@ h3 {
   letter-spacing: -0.02em;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
+.brand-avatar {
   width: 36px;
   height: 36px;
-  border-radius: 12px;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  color: #041018;
-  font-size: 1rem;
-  font-weight: 700;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 3px rgba(54, 188, 247, 0.08);
 }
 
 .brand-text {
@@ -784,6 +795,16 @@ h2 {
   max-width: 780px;
   margin-inline: auto;
   text-align: center;
+}
+
+.not-found {
+  display: grid;
+  align-items: center;
+  min-height: 68vh;
+}
+
+.not-found h1 {
+  max-width: none;
 }
 
 .contact h2 {

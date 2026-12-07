@@ -17,14 +17,17 @@ Then open <http://localhost:8000>.
 ```text
 .
 ├── index.html      # page content
+├── 404.html        # fallback for unknown routes
 ├── styles.css      # layout, theme and responsive styles
 ├── script.js       # nav, scroll reveal, copy email
 ├── assets/
-│   ├── favicon.svg
+│   ├── avatar.jpg  # nav logo, favicon and social image
 │   └── certificates/
 │       └── pip-collector.png
 └── .nojekyll       # serve files directly, no Jekyll processing
 ```
+
+The logo, favicon and social image all use `assets/avatar.jpg`. Replace that file with a newer GitHub avatar if the profile picture changes.
 
 ## Adding certificates
 
